@@ -1,0 +1,11 @@
+streamlit
+pillow
+numpy
+mtcnn
+keras
+tensorflow
+icrawler
+scikit-learn
+keras-facenet
+opencv-python-headless
+
